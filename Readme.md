@@ -1,7 +1,7 @@
 # Odoardo Volonterio — Research
 
 Independent researcher in mathematics and physics.  
-Bergamo, Italy | [Zenodo profile](https://zenodo.org/search?q=Volonterio%2C+Odoardo)
+Bergamo, Italy | [Zenodo profile](https://zenodo.org/search?q=Volonterio%2C+Odoardo) | [ORCID: 0009-0001-2349-4248](https://orcid.org/0009-0001-2349-4248)
 
 ---
 
